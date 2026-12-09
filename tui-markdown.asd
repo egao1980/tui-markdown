@@ -1,7 +1,7 @@
 (defsystem "tui-markdown"
   :version "0.2.1"
   :description "Markdown and diff rendering for tui-protocol: a streaming CommonMark-subset renderer and a unified / side-by-side diff renderer, both emitting styled text runs"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "markdown-protocol" "0.1.0") "tui-protocol/widgets" "terminal-protocol"
                "diff-protocol")
