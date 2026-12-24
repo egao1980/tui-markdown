@@ -18,7 +18,7 @@
   :in-order-to ((test-op (test-op "tui-markdown/tests"))))
 
 (defsystem "tui-markdown/tests"
-  :depends-on ("tui-markdown" "tui-backend-terminal" "terminal-backend-lisp" "rove")
+  :depends-on ("tui-markdown" "tui-backend-terminal" "terminal-backend-lisp" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
